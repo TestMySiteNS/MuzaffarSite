@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator | WellSpring Family Clinic</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>BMI Calculator</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="bmi.html" class="active">BMI Calculator</a>
+    <a href="appointment.html">Appointment</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section>
+  <h2>Calculate Your Body Mass Index</h2>
+  <div class="bmi-box">
+    <label>Height (cm):</label>
+    <input type="number" id="height" placeholder="e.g. 170">
+    <label>Weight (kg):</label>
+    <input type="number" id="weight" placeholder="e.g. 65">
+    <button onclick="calculateBMI()">Calculate</button>
+    <p id="result"></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 WellSpring Family Clinic</p>
+</footer>
+</body>
+</html>
